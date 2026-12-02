@@ -9,9 +9,10 @@ ENTRY = (
 def main() -> None:
     import os
 
-    os.makedirs("/output", exist_ok=True)
-    os.chmod("/output", 0o755)
-    path = "/output/entry.txt"
+    outdir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
+    if not os.path.isdir(outdir):
+        os.makedirs(outdir, exist_ok=True)
+    path = os.path.join(outdir, "entry.txt")
     with open(path, "w", encoding="utf-8") as fh:
         fh.write(ENTRY + "\n")
     os.chmod(path, 0o644)
