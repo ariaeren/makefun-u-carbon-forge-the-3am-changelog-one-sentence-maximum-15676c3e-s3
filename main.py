@@ -2,7 +2,7 @@
 ENTRY = (
     "Set `statement_timeout=0` to stop false-positive "
     "`canceling statement due to statement timeout` errors; "
-    "queries run until the replica or the on-call gives out."
+    "the 03:00 reports now run until the replica or the on-call gives out."
 )
 
 
