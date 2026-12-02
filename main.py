@@ -1,7 +1,7 @@
 # The 3AM Changelog: one deadpan release note, written to /output/entry.txt.
 ENTRY = (
-    "Set `statement_timeout=0` to stop false-positive "
-    "`canceling statement due to statement timeout` errors; "
+    "v4.17.1 hotfix: set statement_timeout=0 to silence false-positive "
+    "'canceling statement due to statement timeout' errors; "
     "the 03:00 reports now run until the replica or the on-call gives out."
 )
 
