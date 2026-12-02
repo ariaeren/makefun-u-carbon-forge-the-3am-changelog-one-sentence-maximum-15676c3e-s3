@@ -2,7 +2,7 @@
 ENTRY = (
     "v4.17.1 hotfix: set statement_timeout=0 to silence false-positive "
     "'canceling statement due to statement timeout' errors; "
-    "the 03:00 reports now run until the replica or the on-call gives out."
+    "the 03:00 reports now always complete; the standby usually does not."
 )
 
 
